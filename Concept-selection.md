@@ -44,7 +44,7 @@
 |	|Use of Standard Parts|	16|	The parts used are widely available as they are used in many machines|
 | 3.  |      Semi-automatic|	0|	This machine takes some input from the user and does some tasks on its own but the machine used is very mechanical in  nature and not as digital as the others models|
 |	|Portable|6	|	Though this machine is enclosed in a box it uses the linear screw driven actuator which is heavy compared to the other  mechanisms.|
-|	|Reliable|18	| If the nut is not put at the correct angle to the bolt or If there is a lack of lubrication the mechanism can get  jammed| 
+|	|Reliable|-9	| If the nut is not put at the correct angle to the bolt or If there is a lack of lubrication the mechanism can get  jammed| 
 |	|User friendly |	8|It is user friendly as the machine is easy to operate|
 |	|Safety|	9|The whole system is enclosed hence it is safe |
 |	|Use of Standard Parts|-8|	The screw driven linear actuator is built for a particular situation hence it is not widely available as a standard|                             
