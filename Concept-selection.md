@@ -43,7 +43,7 @@
 
 
 |2.	|Semi-automatic	|8	|This machine takes some input from the user and does some tasks on its own.|
-	|Portable	|12	This machine is compact as the degree of freedom is 1 (x- axis) and uses only one set of moving part |
+	|Portable	|12	|This machine is compact as the degree of freedom is 1 (x- axis) and uses only one set of moving part |
 	|Reliable	|9	|This uses the rack and pinion mechanism which is a kind of gear mechanism has been used for a very long time as it is 
                                  reliable.|
 	|User friendly	|7	|This is user friendly as the viewing angle doesn’t strain the user while doing adjustments|
@@ -53,13 +53,13 @@
 
 
 
-| 3.        Semi-automatic|	0|	This machine takes some input from the user and does some tasks on its own but the machine used is very 
+| 3.  |      Semi-automatic|	0|	This machine takes some input from the user and does some tasks on its own but the machine used is very 
                                    mechanical in  nature and not as digital as the others models|
-|	Portable|	6|	Though this machine is enclosed in a box it uses the linear screw driven actuator which is heavy compared to the other 
+|	Portable|	|6|	Though this machine is enclosed in a box it uses the linear screw driven actuator which is heavy compared to the other 
                                 mechanisms.|
 |	Reliable	|18	| If the nut is not put at the correct angle to the bolt or If there is a lack of lubrication the mechanism can get 
                                   jammed| 
-|	User friendly|	8|	It is user friendly as the machine is easy to operate|
+|	User friendly |	8|	It is user friendly as the machine is easy to operate|
 |	Safety|	9|	The whole system is enclosed hence it is safe |
 
 |	Use of Standard Parts|-8|	The screw driven linear actuator is built for a particular situation hence it is not widely available as a                                          
