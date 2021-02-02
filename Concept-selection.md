@@ -14,7 +14,7 @@
 
 |Objectives |Weightage	|Design Idea 1 |Design Idea 2|	Design Idea 3|	Design Idea 4|
 |-----------|-----------|--------------|-------------|---------------|---------------|
-|Semi-automatic|	8|	|+	|+	|0|	Datum|
+|Semi-automatic|	8|	|+	|+	|Datum|
 |Portable	|6	    |++	|++	|+	|Datum|
 |Reliable	|9	|+	|+	|-	|Datum |
 |User friendly	|7	|0	|+	|0|	Datum|
