@@ -14,7 +14,7 @@
 
 |Objectives |Weightage	|Design Idea 1 |Design Idea 2|	Design Idea 3|	Design Idea 4|
 |-----------|-----------|--------------|-------------|---------------|---------------|
-|Semi-automatic|	8|	|+	|+	|Datum|
+|Semi-automatic|	8|+	|+	|+	|Datum|
 |Portable	|6	    |++	|++	|+	|Datum|
 |Reliable	|9	|+	|+	|-	|Datum |
 |User friendly	|7	|0	|+	|0|	Datum|
@@ -30,10 +30,7 @@
 
 |Design Idea No. |Objective|Score given|justification|
 |----------------|---------|-----------|-------------|
-
-
-|  1.     |Semi-automatic|	 8	|This machine takes some input from the user and does some tasks on its own |
-|---------|--------------|--------------|---------------------------------------------------------------------------|
+|  1.     |Semi-automatic|8|This machine takes some input from the user and does some tasks on its own |
 |	|Portable	|12	|Since this machine uses very few moving components it is low in weight hence portable | 
 |	|Reliable	|9	|The hinge mechanism has been in use for a very long time and has proven its reliability |
 |	|User friendly	|0	|The switches are not easy to access as they are vey close to the machinery |
