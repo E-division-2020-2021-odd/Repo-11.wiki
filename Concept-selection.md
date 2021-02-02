@@ -33,6 +33,7 @@
 
 
 |  1.     |Semi-automatic|	 8	|This machine takes some input from the user and does some tasks on its own |
+|---------|--------------|--------------|---------------------------------------------------------------------------|
 |	|Portable	|12	|Since this machine uses very few moving components it is low in weight hence portable | 
 |	|Reliable	|9	|The hinge mechanism has been in use for a very long time and has proven its reliability |
 |	|User friendly	|0	|The switches are not easy to access as they are vey close to the machinery |
