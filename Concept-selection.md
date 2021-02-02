@@ -54,8 +54,7 @@
 |       |        |      |     |               jammed| 
 |	|User friendly |	8|	It is user friendly as the machine is easy to operate|
 |	|Safety|	9|	The whole system is enclosed hence it is safe |
-|	|Use of Standard Parts|-8|	The screw driven linear actuator is built for a particular situation hence it is not widely available as a                                          
-|        |                       |   |       standard.|
+|	|Use of Standard Parts|-8|	The screw driven linear actuator is built for a particular situation hence it is not widely available as a                                             |       standard.|
 |4.	|Semi-automatic	|0|	
 |	|Portable	|0|	
 |	|Reliable	|0|	
