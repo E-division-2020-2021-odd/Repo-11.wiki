@@ -38,18 +38,14 @@
 |	|Reliable	|9	|The hinge mechanism has been in use for a very long time and has proven its reliability |
 |	|User friendly	|0	|The switches are not easy to access as they are vey close to the machinery |
 |	|Safety  	|-9	|The hinge mechanism is close to the control unit hence it becomes unsafe to access|
-|	|Use of Standard Parts	|8	|Hinge is a widely available and it is used in many machines|
-
-
-
-
+|	|Use of Standard Parts	|8	|Hinge is a widely available and it is used in many machines.
 |2.	|Semi-automatic	|8	|This machine takes some input from the user and does some tasks on its own.|
-	|Portable	|12	|This machine is compact as the degree of freedom is 1 (x- axis) and uses only one set of moving part |
-	|Reliable	|9	|This uses the rack and pinion mechanism which is a kind of gear mechanism has been used for a very long time as it is 
+|	|Portable	|12	|This machine is compact as the degree of freedom is 1 (x- axis) and uses only one set of moving part |
+|	|Reliable	|9	|This uses the rack and pinion mechanism which is a kind of gear mechanism has been used for a very long time as it is 
                                  reliable.|
-	|User friendly	|7	|This is user friendly as the viewing angle doesn’t strain the user while doing adjustments|
-	|Safety	|-9	|The rack and pinion mechanism is exposed and may injure someone if they touch it by accident|
-	|Use of Standard Parts|	16|	The parts used are widely available as they are used in many machines|
+|	|User friendly	|7	|This is user friendly as the viewing angle doesn’t strain the user while doing adjustments|
+|	|Safety	|-9	|The rack and pinion mechanism is exposed and may injure someone if they touch it by accident|
+|	|Use of Standard Parts|	16|	The parts used are widely available as they are used in many machines|
 
 
 
